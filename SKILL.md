@@ -4,7 +4,7 @@ description: 按「学校 + 科目」检索近几年免费期末试卷的公开�
 agent_created: true
 ---
 
-# Exam Find Skill
+# 期末找卷（exam-find-skill）
 
 ## 目的
 

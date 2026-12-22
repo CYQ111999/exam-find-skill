@@ -7,6 +7,7 @@
 - `download-plan` 先打印 `CONFIRM CARD`，未加 `--confirmed` 前改动 0 项。
 - 新增可复现基准 `bench/selftest.py`（21 项断言）与明暗自适应演示图（`docs/demo.svg`、`docs/guardrail.svg`）。
 - 新增 CI 工作流、Issue/PR 模板、双语 README、插件市场元数据与 MIT 许可证；默认门面改为中文。
+- 强化宣传门面：居中首屏、高信号徽章、30 秒一键安装、亮点对照表、Star 引导与考试祝福；`SKILL.md` / `CONTRIBUTING.md` / CI 等所有标题中文化；GitHub Release 提供 zip 直下。
 - `references/known-repos.md` 收录 30+ 已核验公开试卷仓库。
 
 ## 1.0.0

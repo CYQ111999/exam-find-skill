@@ -4,6 +4,8 @@
 
 > Find free public past final exam papers by **school + subject**. Your AI does the searching using its own web and GitHub tools — no API key, no crawler to maintain, no paywall bypass.
 
+[![GitHub stars](https://img.shields.io/github/stars/CYQ111999/exam-find-skill?style=flat-square&color=e3b341)](https://github.com/CYQ111999/exam-find-skill/stargazers)
+[![Release](https://img.shields.io/badge/release-v1.1.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-find-skill/releases)
 [![CI](https://github.com/CYQ111999/exam-find-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/CYQ111999/exam-find-skill/actions/workflows/ci.yml)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-6a4ce2)](SKILL.md)
 [![License](https://img.shields.io/badge/license-MIT-2a78d6)](LICENSE)
@@ -46,7 +48,7 @@ say "find XUPT Data Structures last year"
 /plugin install exam-find-skill
 ```
 
-Or copy this directory into your host's skills folder. No API key, no configuration.
+Or grab `exam-find-skill.zip` from [Releases](https://github.com/CYQ111999/exam-find-skill/releases/latest) and copy this directory into your host's skills folder. No API key, no configuration — only `python3` (standard library, zero dependencies).
 
 ## Try it
 
@@ -88,4 +90,4 @@ The self-test checks the script's deterministic checks (21 assertions), not live
 
 ---
 
-⭐ **If you want a free-only, no-paywall way to find past papers, give it a star.**
+⭐ **If it helps you find your papers, [give it a star](https://github.com/CYQ111999/exam-find-skill/stargazers) — and good luck on your finals!**
