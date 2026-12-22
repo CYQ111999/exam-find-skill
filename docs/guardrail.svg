@@ -1,0 +1,21 @@
+<svg viewBox="0 0 680 300" width="100%" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .bg{fill:#0d1117}.card{fill:#161b22}.ok{fill:#12261e}
+  .t{fill:#e6edf3}.m{fill:#8b949e}.red{fill:#f85149}.green{fill:#3fb950}.bd{stroke:#30363d}.okbd{stroke:#2ea043}
+  @media (prefers-color-scheme: light){
+    .bg{fill:#ffffff}.card{fill:#f6f8fa}.ok{fill:#e6ffec}
+    .t{fill:#1f2328}.m{fill:#59636e}.red{fill:#cf222e}.green{fill:#1a7f37}.bd{stroke:#d1d9e0}.okbd{stroke:#1a7f37}
+  }
+</style>
+<rect class="bg" width="680" height="300"/>
+<text class="t" x="40" y="44" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="600">免费优先靠代码强制，不靠提示词自觉</text>
+<text class="m" x="40" y="70" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">搜索命中一个付费文档站时，会发生什么：</text>
+<rect class="card bd" x="40" y="90" width="600" height="44" rx="8"/>
+<text class="t" x="56" y="117" font-family="Consolas,'Microsoft YaHei',monospace" font-size="13">命中：max.book118.com/...2024-2025 期末A卷.pdf</text>
+<line x1="340" y1="134" x2="340" y2="160" class="m" stroke-width="1.5"/>
+<rect class="card bd" x="40" y="160" width="600" height="52" rx="8"/>
+<text class="m" x="56" y="182" font-family="Consolas,monospace" font-size="12">$ python find_guard.py classify-source --url ...</text>
+<text class="red" x="56" y="202" font-family="Consolas,'Microsoft YaHei',monospace" font-size="13">PAYWALL：付费文档站域名 book118.com —— 直接剔除（exit 2）</text>
+<rect class="ok okbd" x="40" y="228" width="600" height="48" rx="8"/>
+<text class="green" x="56" y="257" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">替代：公开仓库 PDF / 开放平台直链 —— 无论模型发什么，脚本都拒绝付费墙。</text>
+</svg>

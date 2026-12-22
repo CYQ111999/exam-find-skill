@@ -1,0 +1,29 @@
+<svg viewBox="0 0 680 340" width="100%" xmlns="http://www.w3.org/2000/svg">
+<style>
+  .bg{fill:#0d1117}.card{fill:#161b22}.ok{fill:#12261e}.tag{fill:#1c2a3a}
+  .t{fill:#e6edf3}.m{fill:#8b949e}.blue{fill:#58a6ff}.green{fill:#3fb950}.amber{fill:#d29922}
+  .bd{stroke:#30363d}.okbd{stroke:#2ea043}.tagbd{stroke:#1f4b7a}
+  @media (prefers-color-scheme: light){
+    .bg{fill:#ffffff}.card{fill:#f6f8fa}.ok{fill:#e6ffec}.tag{fill:#ddf4ff}
+    .t{fill:#1f2328}.m{fill:#59636e}.blue{fill:#0969da}.green{fill:#1a7f37}.amber{fill:#9a6700}
+    .bd{stroke:#d1d9e0}.okbd{stroke:#1a7f37}.tagbd{stroke:#54aeff}
+  }
+</style>
+<rect class="bg" width="680" height="340"/>
+<text class="t" x="40" y="42" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="20" font-weight="600">从一句模糊请求到一份验证过的免费卷子</text>
+<text class="m" x="40" y="66" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">缺信息才追问 → 4 条路线 → 每条链接过护栏 → 确认下载 → 对话内点开</text>
+
+<rect class="card bd" x="40" y="84" width="600" height="44" rx="8"/>
+<text class="t" x="56" y="111" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="14">你：“找西邮去年大学物理B的期末卷”</text>
+
+<rect class="tag tagbd" x="40" y="140" width="600" height="44" rx="8"/>
+<text class="blue" x="56" y="167" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">4 条路线：本校仓库 → 开放平台 PDF → 跨校兜底 → 图片卷</text>
+
+<rect class="card bd" x="40" y="196" width="600" height="66" rx="8"/>
+<text class="m" x="56" y="218" font-family="Consolas,'Microsoft YaHei',monospace" font-size="12">$ python find_guard.py classify-source --url ...   # 逐条验证候选</text>
+<text class="green" x="56" y="238" font-family="Consolas,'Microsoft YaHei',monospace" font-size="12">DIRECT_FILE · 2024-2025 · A卷 · %PDF- 文件头校验通过</text>
+<text class="amber" x="56" y="254" font-family="Consolas,'Microsoft YaHei',monospace" font-size="12">PAYWALL → 直接剔除   |   LOGIN_FREE / PAN_CODE → 档位徽章</text>
+
+<rect class="ok okbd" x="40" y="274" width="600" height="46" rx="8"/>
+<text class="green" x="56" y="302" font-family="'Microsoft YaHei','PingFang SC','Noto Sans SC',sans-serif" font-size="13">CONFIRM CARD → check-path（只写 D 盘）→ check-file → 对话内点开文件</text>
+</svg>

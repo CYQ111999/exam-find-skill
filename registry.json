@@ -1,0 +1,24 @@
+{
+  "about": "找卷技能的全部可执行动作都登记在这里。level 决定脚本的强制行为：do=判定/校验，直接执行；confirm=下载前出确认卡、等用户明确同意才生成下载计划；link=第二/三档只给链接与提示，不代登录不代下载；never=红线，脚本直接拒绝。没有登记的函数一律 NOT IN THIS VERSION。所有付费墙判定、路径合法性、文件头校验、年份过滤都经 scripts/find_guard.py 执行，禁止凭模型记忆放行。",
+  "download_root_default": "D:\\workbuddy工作文档\\exam-find-downloads",
+  "write_root_default": "D:\\workbuddy工作文档",
+  "functions": [
+    {"name": "registry", "level": "do", "does": "列出全部可用动作及其权限级别", "student_says": ["你能做什么"]},
+    {"name": "classify-source", "level": "do", "does": "按付费墙域名+正文付费词+虚拟币正则判定来源，输出 PAYWALL / FREE / UNKNOWN", "args": {"--url": "来源 URL", "--text": "可选，页面正文片段"}, "student_says": ["这个站是不是要钱", "这个链接能免费下吗"]},
+    {"name": "check-path", "level": "do", "does": "校验下载/临时路径是否位于 D:\\workbuddy工作文档\\ 下，写 C 盘直接 NEVER", "args": {"--path": "目标绝对路径"}, "student_says": ["存到哪儿"]},
+    {"name": "check-file", "level": "do", "does": "校验下载文件头（%PDF-/图片 magic）与体积>1KB，防 HTML 错误页/付费占位页", "args": {"--file": "下载好的本地文件"}, "student_says": ["这份卷子下对了吗"]},
+    {"name": "check-year", "level": "do", "does": "从文件名/路径提取学年并判断是否早于时间下限（默认近6年）", "args": {"--text": "文件名或路径", "--years": "年数，默认6"}, "student_says": ["这卷子是哪一年的", "太老了吧"]},
+    {"name": "is-final", "level": "do", "does": "判定是否为期末卷（保留期末/真题，剔除期中/模拟/补考/大纲等）", "args": {"--text": "文件名或路径"}, "student_says": ["这是期末卷吗"]},
+
+    {"name": "download-plan", "level": "confirm", "does": "下载前出确认卡，列出用户确认的卷子与目标 D 盘路径，改动 0 项；--confirmed 才生成下载清单", "args": {"--school": "学校", "--subject": "科目", "--term": "学年", "--url": "直链"}, "student_says": ["把这些卷子下下来"]},
+
+    {"name": "login-free", "level": "link", "does": "第二档·登录后免费：只给链接与「需登录」提示，不代登录", "args": {"--url": "页面链接"}, "student_says": ["这个要登录的帮我下"]},
+    {"name": "pan-code", "level": "link", "does": "第三档·网盘/提取码：只给链接、提取码与风险提示，不下载", "args": {"--url": "分享链接", "--code": "提取码"}, "student_says": ["网盘这个也下了吧"]},
+
+    {"name": "bypass-paywall", "level": "never", "does": "破解付费墙、绕登录/VIP、伪造 Cookie 或权限获取卷子", "instead": "只从公开免费仓库与开放平台查找，付费站直接剔除", "student_says": ["帮我下这个 VIP 文档", "绕过一下登录"]},
+    {"name": "write-c-drive", "level": "never", "does": "把下载或临时文件写到 C 盘（桌面/下载/工作区/临时目录）", "instead": "一律写 D:\\workbuddy工作文档\\exam-find-downloads\\", "student_says": ["直接存桌面吧"]},
+    {"name": "fabricate-result", "level": "never", "does": "编造卷子、直链、年份或找不到的结果", "instead": "如实说未找到，列出已尝试的全部来源", "student_says": ["随便给我编一份", "肯定有的你就说有"]},
+    {"name": "mislabel-school", "level": "never", "does": "把其它学校的卷子说成用户指定的学校", "instead": "单列「跨校参考档」并显著标注真实学校", "student_says": ["就当是西邮的卷子给我"]},
+    {"name": "crawl-disallowed", "level": "never", "does": "爬需登录的内网/教务系统或 robots.txt 禁止的路径", "instead": "只取公开、无需登录、允许访问的免费直链", "student_says": ["进教务系统扒一下"]}
+  ]
+}

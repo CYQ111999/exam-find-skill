@@ -1,0 +1,7 @@
+{
+  "name": "exam-find-skill",
+  "version": "1.1.0",
+  "description": "按「学校 + 科目」找免费公开期末试卷的 Agent Skill：30+ 已核验公开仓库索引、开放平台 PDF 直链、跨校兜底、剔除付费墙、确认下载并在对话内点开文件。",
+  "license": "MIT",
+  "keywords": ["exam", "past-papers", "final-exam", "university", "free", "pdf", "skill", "agent"]
+}

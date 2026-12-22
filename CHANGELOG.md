@@ -1,0 +1,14 @@
+# 更新日志
+
+## 1.1.0
+
+- 新增代码级护栏：`registry.json`（14 个动作，四级权限 `do`/`confirm`/`link`/`never`）+ `scripts/find_guard.py`（纯标准库，只写 D 盘）。
+- `classify-source` 剔除付费墙域名、付费词与虚拟币下载门槛；`check-path` 拦截写 C 盘；`check-file` 校验 `%PDF-`/图片文件头与体积；`check-year` 与 `is-final` 强制近 6 年与只收期末卷。
+- `download-plan` 先打印 `CONFIRM CARD`，未加 `--confirmed` 前改动 0 项。
+- 新增可复现基准 `bench/selftest.py`（21 项断言）与明暗自适应演示图（`docs/demo.svg`、`docs/guardrail.svg`）。
+- 新增 CI 工作流、Issue/PR 模板、双语 README、插件市场元数据与 MIT 许可证；默认门面改为中文。
+- `references/known-repos.md` 收录 30+ 已核验公开试卷仓库。
+
+## 1.0.0
+
+- 初始 4 阶段交互闭环：澄清 → 4 路线穷尽检索 → 询问并下载 → 对话内呈现。

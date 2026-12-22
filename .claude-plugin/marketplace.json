@@ -1,0 +1,14 @@
+{
+  "name": "exam-find-skill",
+  "description": "按「学校 + 科目」找免费公开的往年期末卷：已核验仓库索引、开放平台直链、跨校兜底、确认后下载并在对话内呈现。",
+  "owner": {
+    "name": "exam-find contributors"
+  },
+  "plugins": [
+    {
+      "name": "exam-find-skill",
+      "source": "./",
+      "description": "让你的 AI 按学校和科目查找公开免费的期末卷：自动跳过付费墙，缺信息时才追问，下载后直接在对话内点开文件。"
+    }
+  ]
+}

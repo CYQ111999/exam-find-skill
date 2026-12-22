@@ -1,0 +1,24 @@
+name: skill-ci
+on: [push, pull_request]
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Syntax check find_guard.py
+        run: python -m py_compile scripts/find_guard.py
+      - name: Guardrail self-test (reproducible benchmark)
+        run: python bench/selftest.py
+      - name: Validate JSON
+        run: |
+          python -c "import json; json.load(open('registry.json',encoding='utf-8')); json.load(open('.claude-plugin/marketplace.json',encoding='utf-8')); json.load(open('.claude-plugin/plugin.json',encoding='utf-8'))"
+      - name: Check required files
+        run: |
+          test -f SKILL.md
+          test -f references/known-repos.md
+          test -f references/rules.md
+          test -f LICENSE
