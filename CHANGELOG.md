@@ -1,5 +1,11 @@
 # 更新日志
 
+## 1.2.0
+
+- 上架 SkillHub 元数据：补齐 `slug`、`displayName`、`version`、`summary`、`description_zh/en`、`tags`、`license`、`homepage`、`author`、`examples_zh/en`，通过 `skillhub publish --dry-run` 预检。
+- 宣传口径统一：GitHub 描述、README、插件元数据与 SkillHub 列表保持一致（中文优先，突出「自动剔除付费墙 / 4 路检索 / 确认后下载并在对话内点开」）。
+- 已提交 SkillHub 发布（`exam-find-skill@1.2.0`）；README 增加 SkillHub 徽章与 `skillhub install exam-find-skill` 安装指引。
+
 ## 1.1.0
 
 - 新增代码级护栏：`registry.json`（14 个动作，四级权限 `do`/`confirm`/`link`/`never`）+ `scripts/find_guard.py`（纯标准库，只写 D 盘）。

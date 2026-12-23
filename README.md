@@ -7,7 +7,8 @@
 只找**公开免费原件**，自动踢掉付费文库；缺信息才追问，找到后确认下载、直接在对话里点开。
 
 [![Stars](https://img.shields.io/github/stars/CYQ111999/exam-find-skill?style=flat-square&color=e3b341)](https://github.com/CYQ111999/exam-find-skill/stargazers)
-[![Release](https://img.shields.io/badge/release-v1.1.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-find-skill/releases)
+[![Release](https://img.shields.io/badge/release-v1.2.0-00b894?style=flat-square)](https://github.com/CYQ111999/exam-find-skill/releases)
+[![SkillHub](https://img.shields.io/badge/SkillHub-%E4%B8%80%E9%94%AE%E5%AE%89%E8%A3%85-6366f1?style=flat-square)](https://skillhub.cn/skills/exam-find-skill)
 [![CI](https://github.com/CYQ111999/exam-find-skill/actions/workflows/ci.yml/badge.svg)](https://github.com/CYQ111999/exam-find-skill/actions/workflows/ci.yml)
 [![Agent Skill](https://img.shields.io/badge/Agent%20Skill-SKILL.md-6a4ce2?style=flat-square)](SKILL.md)
 [![护栏](https://img.shields.io/badge/%E6%8A%A4%E6%A0%8F-%E6%9D%83%E9%99%90%E8%A1%A8%20%2B%20%E8%84%9A%E6%9C%AC-00b894?style=flat-square)](registry.json)
@@ -51,6 +52,12 @@
 **开箱即用**：不需要 API Key、不需要服务器、不需要建索引、不需要改配置；唯一依赖是 `python3`（只用标准库，零第三方包）。
 
 不想敲命令？下载 [Releases](https://github.com/CYQ111999/exam-find-skill/releases/latest) 里的 `exam-find-skill.zip`，解压把整个 `exam-find-skill/` 文件夹放进宿主的 skills 目录，重启宿主即生效。
+
+**SkillHub / WorkBuddy 市场**：在 WorkBuddy 技能市场搜索「期末找卷」，或一行命令安装：
+
+```bash
+skillhub install exam-find-skill --dir ~/.workbuddy/skills/
+```
 
 ## 🧪 试一试
 

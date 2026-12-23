@@ -1,6 +1,20 @@
 ---
 name: exam-find-skill
-description: 按「学校 + 科目」检索近几年免费期末试卷的公开资源导航技能。当用户想找某校某科的期末考试卷、往年卷、A/B 卷、期末真题，或说「帮我找 / 下载 XX 大学 XX 课的期末卷」时使用。技能让 AI 自己用联网搜索与 GitHub 工具取证，只收录公开免费可直接获取的卷子，自动剔除付费墙来源；用户描述不清时先提问补全（学校、A/B 分科、年份等），范围明确时尽可能多地找齐近几年卷子，询问后下载并直接在对话内呈现可点开预览的文件（附首页缩略图）。本校找不到时自动跨校检索同科目卷子兜底。触发边界：意图是「找卷子 / 要下载直链」时用本技能；若用户是要「复习 / 批改讲题 / 排计划」，优先用配套的 exam-review-tutor。
+slug: exam-find-skill
+displayName: "期末找卷"
+display_name: "期末找卷"
+display_name_en: "Exam Find Skill"
+version: 1.2.0
+summary: "按「学校 + 科目」找近几年免费公开期末卷：自动踢掉付费文库，4 路检索 + 跨校兜底，确认后下载并在对话内直接点开文件。"
+description: "按「学校 + 科目」检索近几年免费期末试卷的公开资源技能。当用户说「帮我找 XX 大学 XX 课的期末卷 / 往年卷 / 真题」「有没有某科 A/B 卷」「下载去年期末试卷」时使用：AI 用联网搜索与 GitHub 工具走 4 条路线取证，只收录公开免费可直接打开的原件，自动剔除付费文库；缺学校或 A/B 分科时先提问，范围明确时尽量找齐近几年卷子，确认后下载并在对话内呈现（附首页缩略图）。本校找不到自动跨校同科目兜底并标注真实学校，绝不虚构。触发边界：找卷子 / 要下载直链用本技能；复习、批改、讲题、排计划用配套的 exam-review-tutor。"
+description_zh: "按「学校 + 科目」找近几年免费公开期末卷：4 条路线检索（本校公开仓库 / 开放平台直链 / 跨校兜底 / 图片卷），自动剔除付费文库，下载前校验文件头，并在对话内直接点开预览。"
+description_en: "Find free public past final-exam papers by school + subject. Searches verified public repos and open course platforms, excludes paywalled sources, asks before downloading, and opens every paper right in the chat."
+tags: [exam, past-papers, final-exam, university, pdf, 期末, 真题, 找卷]
+license: MIT
+homepage: "https://github.com/CYQ111999/exam-find-skill"
+author: "陈弈全"
+examples_zh: ["帮我找西安邮电大学 2024-2025 大学物理 B 的期末卷", "找一下我们学校数据结构近几年的期末真题，有的话直接下载", "帮我找概率论与数理统计的期末卷，A/B 卷都要"]
+examples_en: ["Find the 2024-2025 final exam for University Physics B at Xi'an University of Posts and Telecommunications", "Look for recent Data Structures final papers and download them", "Find Probability and Statistics final papers (both A and B versions)"]
 agent_created: true
 ---
 
